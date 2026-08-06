@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: smartride-java
+    runtime: docker
+    region: oregon
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SPRING_DATASOURCE_URL
+        fromDatabase:
+          name: smartride-db
+          property: connectionString
+      - key: SPRING_DATASOURCE_USERNAME
+        fromDatabase:
+          name: smartride-db
+          property: user
+      - key: SPRING_DATASOURCE_PASSWORD
+        fromDatabase:
+          name: smartride-db
+          property: password
+      - key: APP_MAIL_ENABLED
+        value: "false"
+      - key: H2_CONSOLE_ENABLED
+        value: "false"
+      - key: SPRING_JPA_HIBERNATE_DDL_AUTO
+        value: update
+      - key: SPRING_DATASOURCE_DRIVER_CLASS_NAME
+        value: org.postgresql.Driver
+
+databases:
+  - name: smartride-db
+    region: oregon
+    plan: free

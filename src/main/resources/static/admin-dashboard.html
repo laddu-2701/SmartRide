@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - SmartRide</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+</head>
+<body data-page="admin">
+    <header class="topbar slim">
+        <div>
+            <p class="eyebrow">SmartRide</p>
+            <h1>Admin dashboard</h1>
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="search-rides.html">Search Rides</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="notifications.html">Notifications</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card hero">
+            <div>
+                <h2>System summary</h2>
+                <p>Tracks: users, rides, bookings, payments, reviews, and revenue.</p>
+            </div>
+            <div class="stats admin-stats">
+                <div><span id="adminUsers">0</span><small>Users</small></div>
+                <div><span id="adminRides">0</span><small>Rides</small></div>
+                <div><span id="adminBookings">0</span><small>Bookings</small></div>
+                <div><span id="adminPayments">0</span><small>Payments</small></div>
+                <div><span id="adminReviews">0</span><small>Reviews</small></div>
+                <div><span id="adminRevenue">0</span><small>Revenue</small></div>
+            </div>
+        </section>
+
+        <section class="grid admin-grid">
+            <article class="card"><h3>Notifications</h3><p id="adminNotifications">0</p></article>
+            <article class="card"><h3>Tracking</h3><p>Ride status and location are updated with simple tracking records.</p></article>
+            <article class="card"><h3>Payments</h3><p>Each booking creates a basic payment record and fare amount.</p></article>
+        </section>
+    </main>
+</body>
+</html>

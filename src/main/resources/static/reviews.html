@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews - SmartRide</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+</head>
+<body data-page="reviews">
+    <header class="topbar slim">
+        <div>
+            <p class="eyebrow">SmartRide</p>
+            <h1>Reviews</h1>
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="search-rides.html">Search Rides</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="admin-dashboard.html">Admin</a>
+        </nav>
+    </header>
+
+    <main class="container split">
+        <section class="card form-card">
+            <h2>Leave a review</h2>
+            <form id="reviewForm" class="form">
+                <label>Ride ID <input name="rideId" type="number" min="1" required></label>
+                <label>Your name <input name="reviewerName" required></label>
+                <label>Rating
+                    <select name="rating" required>
+                        <option value="5">5</option>
+                        <option value="4">4</option>
+                        <option value="3">3</option>
+                        <option value="2">2</option>
+                        <option value="1">1</option>
+                    </select>
+                </label>
+                <label>Comment <textarea name="comment" rows="4" required></textarea></label>
+                <button type="submit">Submit review</button>
+            </form>
+            <p id="reviewMessage" class="message"></p>
+        </section>
+
+        <section class="card">
+            <h2>All reviews</h2>
+            <div id="reviewsList" class="list"></div>
+        </section>
+    </main>
+</body>
+</html>

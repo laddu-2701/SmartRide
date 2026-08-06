@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Dashboard - SmartRide</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+</head>
+<body data-page="driver-dashboard">
+    <header class="topbar slim">
+        <div>
+            <p class="eyebrow">SmartRide</p>
+            <h1>Driver dashboard</h1>
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="post-ride.html">Post Ride</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card hero">
+            <div>
+                <h2>Your profile</h2>
+                <p id="driverProfile"></p>
+            </div>
+            <div class="stats">
+                <div><span id="driverRideCount">0</span><small>Rides</small></div>
+                <div><span id="driverBookingCount">0</span><small>Bookings</small></div>
+                <div><span id="driverNotificationCount">0</span><small>Notifications</small></div>
+            </div>
+        </section>
+
+        <section class="grid admin-grid">
+            <article class="card">
+                <h3>Your rides</h3>
+                <div id="driverRidesList" class="list"></div>
+            </article>
+            <article class="card">
+                <h3>Bookings on your rides</h3>
+                <div id="driverBookingsList" class="list"></div>
+            </article>
+            <article class="card">
+                <h3>Latest notifications</h3>
+                <div id="driverNotificationsList" class="list"></div>
+            </article>
+        </section>
+    </main>
+</body>
+</html>

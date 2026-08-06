@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartRide</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+</head>
+<body data-page="home">
+    <header class="topbar">
+        <div>
+            <p class="eyebrow">CarPooling</p>
+            <h1>SmartRide</h1>
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="driver-dashboard.html">Driver Dashboard</a>
+            <a href="passenger-dashboard.html">Passenger Dashboard</a>
+            <a href="register.html">Register</a>
+            <a href="post-ride.html">Post Ride</a>
+            <a href="search-rides.html">Search Rides</a>
+            <a href="my-bookings.html">Bookings</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="admin-dashboard.html">Admin</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero card">
+            <div class="stats" id="dashboardStats">
+                <div><span id="userCount">0</span><small>Users</small></div>
+                <div><span id="rideCount">0</span><small>Rides</small></div>
+                <div><span id="bookingCount">0</span><small>Bookings</small></div>
+            </div>
+        </section>
+
+        <section class="grid">
+            <a class="card action" href="register.html">
+                <h3>Create users</h3>
+                <p>Add passengers and drivers to the system.</p>
+            </a>
+            <a class="card action" href="post-ride.html">
+                <h3>Post rides</h3>
+                <p>Drivers can add trips with seats, time, and price.</p>
+            </a>
+            <a class="card action" href="search-rides.html">
+                <h3>Search and book</h3>
+                <p>Passengers can view rides and book available seats.</p>
+            </a>
+            <a class="card action" href="reviews.html">
+                <h3>Leave reviews</h3>
+                <p>Passengers can review completed rides.</p>
+            </a>
+        </section>
+    </main>
+</body>
+</html>

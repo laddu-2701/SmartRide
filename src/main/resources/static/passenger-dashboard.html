@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passenger Dashboard - SmartRide</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+</head>
+<body data-page="passenger-dashboard">
+    <header class="topbar slim">
+        <div>
+            <p class="eyebrow">SmartRide</p>
+            <h1>Passenger dashboard</h1>
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="search-rides.html">Search Rides</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card hero">
+            <div>
+                <h2>Your profile</h2>
+                <p id="passengerProfile"></p>
+            </div>
+            <div class="stats">
+                <div><span id="passengerBookingCount">0</span><small>Bookings</small></div>
+                <div><span id="passengerPaymentCount">0</span><small>Payments</small></div>
+                <div><span id="passengerNotificationCount">0</span><small>Notifications</small></div>
+            </div>
+        </section>
+
+        <section class="grid admin-grid">
+            <article class="card">
+                <h3>Your bookings</h3>
+                <div id="passengerBookingsList" class="list"></div>
+            </article>
+            <article class="card">
+                <h3>Payment history</h3>
+                <div id="passengerPaymentsList" class="list"></div>
+            </article>
+            <article class="card">
+                <h3>Latest notifications</h3>
+                <div id="passengerNotificationsList" class="list"></div>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
